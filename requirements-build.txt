@@ -1,0 +1,4 @@
+# Only needed to build the .exe (packaging/build.py).
+-r requirements.txt
+pyinstaller==6.22.3            # GPL-2.0+ with an exception: the built app is not affected
+pyinstaller-hooks-contrib==2026.11

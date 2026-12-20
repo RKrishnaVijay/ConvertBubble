@@ -1,0 +1,6 @@
+# App dependencies (pinned). All run locally; none make network calls.
+pypdf==7.4.1                # BSD-3-Clause: merge / split
+pypdfium2==5.15.2           # BSD-3-Clause / Apache-2.0: render pages, extract text
+Pillow==12.3.0              # MIT-CMU: images
+PySide6-Essentials==6.12.1  # LGPL-3.0: the floating widget (Qt)
+shiboken6==6.12.1           # LGPL-3.0: PySide6 runtime

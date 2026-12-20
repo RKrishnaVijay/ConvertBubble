@@ -1,0 +1,7 @@
+# Optional: PDF -> DOCX. Install with:
+#   .\.venv\Scripts\python.exe -m pip install -r requirements-optional.txt
+# pdf2docx is MIT, but it needs PyMuPDF, which is AGPL-3.0 (or a paid
+# commercial licence from Artifex). Fine for personal use; if you give the
+# app to others, the AGPL applies to the whole app. Read before shipping.
+pdf2docx==0.5.13
+PyMuPDF==1.28.2
